@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026-06-10T00:00:00Z",
+  "generatedAt": "2026-06-10T00:00:00Z",
+  "ttlHours": 12,
+  "providers": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "adapter": "openai_chat_completions",
+      "baseUrl": "https://api.openai.com",
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "prefix": "Bearer "
+      },
+      "keyFormat": {
+        "prefixes": ["sk-"],
+        "minLength": 20
+      },
+      "defaultModelId": "gpt-4.1-mini",
+      "supportsPdfNative": false,
+      "enabled": true,
+      "models": [
+        {
+          "id": "gpt-4.1-mini",
+          "label": "GPT-4.1 mini",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text"]
+        },
+        {
+          "id": "gpt-4.1",
+          "label": "GPT-4.1",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text"]
+        },
+        {
+          "id": "gpt-4.1-nano",
+          "label": "GPT-4.1 nano",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text"]
+        },
+        {
+          "id": "gpt-4o",
+          "label": "GPT-4o",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text"]
+        },
+        {
+          "id": "gpt-4o-mini",
+          "label": "GPT-4o mini",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text"]
+        },
+        {
+          "id": "gpt-3.5-turbo",
+          "label": "GPT-3.5 Turbo",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text"]
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "adapter": "anthropic_messages",
+      "baseUrl": "https://api.anthropic.com",
+      "auth": {
+        "type": "header",
+        "header": "x-api-key",
+        "prefix": ""
+      },
+      "extraHeaders": {
+        "anthropic-version": "2023-06-01"
+      },
+      "keyFormat": {
+        "prefixes": ["sk-ant-"],
+        "minLength": 20
+      },
+      "defaultModelId": "claude-3-5-sonnet-latest",
+      "supportsPdfNative": true,
+      "enabled": true,
+      "models": [
+        {
+          "id": "claude-opus-4-5",
+          "label": "Claude Opus 4.5",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "claude-sonnet-4-5",
+          "label": "Claude Sonnet 4.5",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "claude-3-7-sonnet-latest",
+          "label": "Claude 3.7 Sonnet",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "claude-3-5-sonnet-latest",
+          "label": "Claude 3.5 Sonnet",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "claude-3-5-haiku-latest",
+          "label": "Claude 3.5 Haiku",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        }
+      ]
+    },
+    {
+      "id": "google_gemini",
+      "label": "Google Gemini",
+      "adapter": "google_gemini_generate_content",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "auth": {
+        "type": "query",
+        "param": "key"
+      },
+      "keyFormat": {
+        "prefixes": ["AIza"],
+        "minLength": 20
+      },
+      "defaultModelId": "gemini-2.5-flash",
+      "supportsPdfNative": true,
+      "enabled": true,
+      "models": [
+        {
+          "id": "gemini-2.5-flash",
+          "label": "Gemini 2.5 Flash",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "gemini-2.5-pro",
+          "label": "Gemini 2.5 Pro",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "gemini-1.5-flash",
+          "label": "Gemini 1.5 Flash",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        },
+        {
+          "id": "gemini-1.5-pro",
+          "label": "Gemini 1.5 Pro",
+          "status": "active",
+          "deprecated": false,
+          "capabilities": ["text", "pdf"]
+        }
+      ]
+    }
+  ]
+}
