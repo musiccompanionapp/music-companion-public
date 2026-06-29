@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Music Companion App</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a1a;
+      background: #fff;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    h1 { font-size: 2rem; font-weight: 700; margin-bottom: 4px; }
+    h2 { font-size: 1.2rem; font-weight: 700; margin-top: 36px; margin-bottom: 8px; color: #111; }
+    p  { margin-top: 8px; }
+    ul { margin-top: 8px; margin-left: 24px; }
+    li { margin-bottom: 4px; }
+    .effective { color: #555; font-size: 0.9rem; margin-bottom: 32px; }
+    a  { color: #0055cc; }
+    hr { border: none; border-top: 1px solid #e0e0e0; margin: 40px 0; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="effective">Effective date: June 29, 2026</p>
+
+<p>
+  This Privacy Policy explains how <strong>Music Companion App</strong> ("we", "us", "our") handles
+  your information when you use our mobile application (<strong>"the App"</strong>). We are committed
+  to being transparent about what we collect, why we collect it, and how you can control it.
+</p>
+
+<h2>1. Who We Are</h2>
+<p>
+  Music Companion App is an independent developer application. If you have any questions about this
+  policy, please contact us at:
+  <a href="mailto:music.companion.app@gmail.com">music.companion.app@gmail.com</a>
+</p>
+
+<h2>2. Data Stored Locally on Your Device</h2>
+<p>
+  The App stores all of your music library data locally on your device. This includes:
+</p>
+<ul>
+  <li>Pieces, composers, genres, and collections you add to the library</li>
+  <li>Practice routines, sessions, and notes</li>
+  <li>App settings and preferences</li>
+</ul>
+<p>
+  This data never leaves your device unless you explicitly choose to back it up to Google Drive
+  (see Section 5).
+</p>
+
+<h2>3. AI Features and API Keys</h2>
+<p>
+  The App offers optional AI-powered features (such as practice suggestions and piece details).
+  To use these features, you provide your own API key for a third-party AI provider (e.g. OpenAI,
+  Anthropic, or Google Gemini).
+</p>
+<ul>
+  <li>API keys are stored exclusively in your device's secure storage (iOS Keychain /
+      Android EncryptedSharedPreferences).</li>
+  <li>Keys are never included in backups, logs, or any data transmitted to our servers.</li>
+  <li>When you use an AI feature, the App sends a prompt (which may include piece titles or
+      practice context you have entered) directly to the AI provider you selected. That data
+      is governed by the AI provider's own privacy policy.</li>
+</ul>
+
+<h2>4. Microphone Access</h2>
+<p>
+  The App requests access to your device's microphone solely to enable pitch-detection and
+  tuning features. Audio is processed on-device in real time and is never recorded, stored,
+  or transmitted.
+</p>
+
+<h2>5. Google Drive Integration (Optional)</h2>
+<p>
+  You may choose to back up your library data to Google Drive. If you do:
+</p>
+<ul>
+  <li>You will be asked to sign in with your Google account and grant the App permission to
+      create and read files in your Drive (<code>driveFileScope</code>,
+      <code>driveReadonlyScope</code>).</li>
+  <li>The App only reads files that it created itself; it does not access any other Drive
+      content.</li>
+  <li>Backup and restore are always initiated by you. The App does not sync automatically
+      without your action.</li>
+  <li>You can revoke Drive access at any time in your Google Account settings at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+
+<h2>6. Firebase Analytics (Optional, Consent-Based)</h2>
+<p>
+  The App integrates Firebase Analytics to help us understand how features are used in aggregate.
+  Analytics collection is <strong>disabled by default</strong> and is only enabled if you explicitly
+  opt in via the in-app consent screen. You can withdraw consent at any time in the App's
+  Privacy Settings. When disabled, no analytics events are sent.
+</p>
+<p>
+  Firebase Analytics is provided by Google LLC. For more information see
+  <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">
+    Firebase Privacy and Security</a>.
+</p>
+
+<h2>7. Firebase Crashlytics (Always On)</h2>
+<p>
+  The App uses Firebase Crashlytics to automatically collect crash reports whenever the App
+  encounters an unexpected error. Crash reports help us identify and fix stability issues quickly.
+  Crashlytics is always enabled and cannot currently be disabled by the user.
+</p>
+<p>
+  Crash reports include technical diagnostic information such as device model, OS version, App
+  version, stack traces, and the state of the App at the time of the crash. They do not include
+  your music library content, API keys, or personal identifiers beyond an anonymous installation ID.
+</p>
+<p>
+  Firebase Crashlytics is provided by Google LLC. For more information see
+  <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">
+    Firebase Privacy and Security</a>.
+</p>
+
+<h2>8. In-App Purchases</h2>
+<p>
+  The App may offer in-app purchases processed through the Google Play Store. We do not collect or
+  store payment information. Purchases are handled entirely by Google Play and governed by
+  <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice"
+     target="_blank" rel="noopener">Google's privacy policy</a>.
+</p>
+
+<h2>9. Notifications and Alarms</h2>
+<p>
+  The App may send you practice reminders and schedule alarms to prompt your routine. These
+  notifications are generated and displayed locally on your device. No notification content is
+  transmitted externally.
+</p>
+
+<h2>10. Permissions Summary</h2>
+<ul>
+  <li><strong>INTERNET / ACCESS_NETWORK_STATE</strong> – Required to reach AI providers and
+      Firebase services.</li>
+  <li><strong>RECORD_AUDIO</strong> – Required for pitch-detection and tuning features.</li>
+  <li><strong>POST_NOTIFICATIONS</strong> – Required to send practice reminders on
+      Android 13+.</li>
+  <li><strong>FOREGROUND_SERVICE / RECEIVE_BOOT_COMPLETED</strong> – Required to keep a
+      practice timer running reliably in the background and to restore scheduled alarms after
+      device restart.</li>
+  <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</strong> – Required to deliver
+      practice reminders at the precise time you set.</li>
+  <li><strong>com.android.vending.BILLING</strong> – Required to process in-app purchases
+      through Google Play.</li>
+</ul>
+
+<h2>11. Third-Party Services</h2>
+<p>
+  The App may communicate with the following third parties, depending on the features you use:
+</p>
+<ul>
+  <li><strong>Google LLC</strong> – Firebase Analytics (opt-in), Firebase Crashlytics,
+      Google Drive (opt-in), Google Play Billing.</li>
+  <li><strong>OpenAI / Anthropic / Google (Gemini)</strong> – AI features using the API key
+      you supply. Governed by the respective provider's privacy policy.</li>
+</ul>
+<p>
+  We do not sell, rent, or trade your personal data to any third party.
+</p>
+
+<h2>12. Data Retention</h2>
+<p>
+  Your library and practice data are retained on your device for as long as you keep the App
+  installed, or until you delete specific records within the App.
+</p>
+<p>
+  Crash report data is retained by Firebase Crashlytics for 90 days.
+</p>
+<p>
+  Analytics data (if opted in) is retained according to Google Firebase's standard retention
+  periods, which you can review in the Firebase documentation.
+</p>
+
+<h2>13. Deleting Your Data</h2>
+<p>
+  You can delete your data at any time:
+</p>
+<ul>
+  <li><strong>Library / practice data:</strong> Delete individual items within the App, or
+      uninstall the App to remove all locally stored data.</li>
+  <li><strong>Google Drive backups:</strong> Delete backup files directly from your Google
+      Drive or via the App's Backup screen.</li>
+  <li><strong>Analytics data:</strong> Withdraw consent via App Privacy Settings, then contact
+      us at <a href="mailto:music.companion.app@gmail.com">music.companion.app@gmail.com</a>
+      to request deletion of any associated Firebase data.</li>
+  <li><strong>All data deletion request:</strong> Email us at
+      <a href="mailto:music.companion.app@gmail.com">music.companion.app@gmail.com</a> with
+      the subject "Data Deletion Request" and we will respond within 30 days.</li>
+</ul>
+
+<h2>14. Children's Privacy</h2>
+<p>
+  The App is not directed at children under 13 years of age. We do not knowingly collect personal
+  information from children under 13. If you believe a child has provided us with personal
+  information, please contact us and we will promptly delete it.
+</p>
+
+<h2>15. International Data Transfers</h2>
+<p>
+  Crash reports (Crashlytics) and, if opted in, analytics data (Firebase Analytics) may be
+  transferred to and processed in the United States and other countries where Google operates
+  data centers. These transfers are subject to appropriate safeguards as described in Google's
+  privacy documentation.
+</p>
+
+<h2>16. Legal Disclosure</h2>
+<p>
+  We may disclose your information if required to do so by law or in response to a valid legal
+  request (e.g. a court order or government agency request).
+</p>
+
+<h2>17. Changes to This Policy</h2>
+<p>
+  We may update this Privacy Policy from time to time. When we do, we will revise the effective
+  date at the top of this page. For significant changes, we will notify you within the App. We
+  encourage you to review this policy periodically.
+</p>
+
+<h2>18. Contact Us</h2>
+<p>
+  If you have any questions, concerns, or requests regarding this Privacy Policy, please contact
+  us at:<br />
+  <a href="mailto:music.companion.app@gmail.com">music.companion.app@gmail.com</a>
+</p>
+
+<hr />
+<p style="font-size:0.85rem; color:#777;">
+  Music Companion App &bull; Privacy Policy &bull; Last updated June 29, 2026
+</p>
+
+</body>
+</html>
